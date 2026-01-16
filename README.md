@@ -1,103 +1,53 @@
-# Password Auditing Lab
+# ⚔️ Brute Force Simulator
 
-🔐 **Educational Cybersecurity Training Platform**
+**Educational password attack simulator for learning cybersecurity concepts.**
 
-An enterprise-grade, full-stack web application for learning password auditing, ethical hacking, and security testing concepts. Strictly educational and operates only on mock data.
-
-## ⚠️ DISCLAIMER
-
-**This application is for EDUCATIONAL use only.** Unauthorized password testing is ILLEGAL and violates computer fraud laws (CFAA, GDPR, etc.).
-
-- Only test systems you own or have explicit written permission to test
-- Unauthorized access can result in criminal prosecution and imprisonment
-- This tool operates exclusively on mock data and user-provided test files
-- Respect privacy and follow all applicable laws
+## ⚠️ Legal Notice
+**Educational use only.** Unauthorized password testing is illegal. Only test systems you own or have explicit written permission to test.
 
 ## Features
+✅ 50 realistic mock users with hidden passwords  
+✅ 500-password wordlist generator (50 actual + 450 random)  
+✅ Multi-user simultaneous brute force attack  
+✅ Real-time dashboard with interactive charts  
+✅ Download reports (HTML, CSV, Text)  
+✅ Dark cybersecurity theme  
 
-### 1. 🔐 Authorization Gate
-- Mandatory disclaimer and acceptance checkbox
-- Clear warnings about legal implications
-- Requires explicit acknowledgment before access
+## Quick Start
 
-### 2. 🔓 Login Audit Simulator
-- Simulate brute-force password attacks
-- Upload password wordlists
-- Test against multiple usernames
-- Real-time progress tracking
-- Support for bcrypt and legacy hash types
-- Session-based audit tracking
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-### 3. 📁 File Password Audit (Sandbox Mode)
-- Upload encrypted test files (PDF, ZIP, DOCX)
-- Attempt password verification
-- Operate only on user-provided files
-- No real system access
+Opens at: `http://localhost:8501`
 
-### 4. 📊 Live Attack Monitor
-- Real-time audit statistics
-- Success rate tracking
-- Elapsed time monitoring
-- Attempt timeline visualization
-
-### 5. 📈 Results Dashboard
-- Comprehensive analytics
-- Multiple chart visualizations:
-  - Attempts over time (line chart)
-  - Success vs failure ratio (pie chart)
-  - Attempts per username (bar chart)
-  - Password strength distribution
-- Detailed metrics and statistics
-
-### 6. 📥 Downloadable Reports
-- PDF reports with findings
-- HTML snapshots for sharing
-- JSON data exports
-- Legal disclaimers included
+## Usage
+1. Accept legal terms
+2. Load 50 users
+3. Generate 500-word wordlist
+4. Select target users
+5. Click START ATTACK
+6. View results & download report
 
 ## Tech Stack
+- **Framework:** Streamlit
+- **Data:** Pandas
+- **Charts:** Plotly
+- **Language:** Python 3.8+
 
-### Backend
-- **Node.js** + **Express.js** - RESTful API server
-- **bcrypt** - Secure password hashing
-- **Multer** - File upload handling
-- **Express Rate Limit** - DDoS protection
-- **Helmet** - Security headers
-- **Joi** - Input validation
-- **PDFKit** - PDF generation
+## Project Files
+- `app.py` - Main application (797 lines)
+- `requirements.txt` - Python dependencies
+- `README.md` - This file
 
-### Frontend
-- **React 18** - UI framework
-- **Tailwind CSS** - Styling with dark theme
-- **Recharts** - Data visualization
-- **Axios** - HTTP client
-- **React Icons** - Icon library
-- **React Router** - Navigation
+## Deploy to Streamlit Cloud
+1. Push to GitHub
+2. Go to [share.streamlit.io](https://share.streamlit.io)
+3. Select repo → Deploy
 
-## Project Structure
-
-```
-password-auditing-lab/
-├── backend/
-│   ├── controllers/
-│   │   ├── auditController.js
-│   │   ├── fileController.js
-│   │   └── reportController.js
-│   ├── middleware/
-│   │   └── validation.js
-│   ├── routes/
-│   │   ├── auditRoutes.js
-│   │   ├── fileRoutes.js
-│   │   └── reportRoutes.js
-│   ├── utils/
-│   │   └── passwordUtils.js
-│   ├── server.js
-│   ├── package.json
-│   └── .env
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── AuthorizationGate.js
+## GitHub
+📦 Repository: [github.com/MrSdas10/Brute-Force-Simulator](https://github.com/MrSdas10/Brute-Force-Simulator)
 │   │   │   ├── LoginAuditSimulator.js
 │   │   │   ├── Dashboard.js
 │   │   │   └── ReportGenerator.js
