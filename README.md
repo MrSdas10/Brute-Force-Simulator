@@ -1,9 +1,6 @@
 # ⚔️ Brute Force Simulator
 
-**Educational password attack simulator for learning cybersecurity concepts.**
-
-## ⚠️ Legal Notice
-**Educational use only.** Unauthorized password testing is illegal. Only test systems you own or have explicit written permission to test.
+**Educational password attack simulator for awarenesss.**
 
 ## Features
 ✅ 50 realistic mock users with hidden passwords  
@@ -19,8 +16,8 @@
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
 Opens at: `http://localhost:8501`
+or You can dirctly use and view it through this link : https://brute-force-simulator.streamlit.app/
 
 ## Usage
 1. Accept legal terms
